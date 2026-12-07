@@ -1,0 +1,6 @@
+channel,transaction_count,total_value,average_value,transaction_percentage
+ATM,1937,677955.64,350.0,19.37
+Online,2033,641028.16,315.31,20.33
+Branch,1986,630544.86,317.49,19.86
+POS,2034,584889.62,287.56,20.34
+Mobile,2010,578297.51,287.71,20.1

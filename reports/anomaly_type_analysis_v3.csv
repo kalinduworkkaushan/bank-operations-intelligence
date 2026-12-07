@@ -1,0 +1,5 @@
+anomaly_type,transaction_count,average_amount,total_value
+Rapid_Repeat,75,218.32,16374.15
+Unusual_Hour,75,249.99,18749.22
+Unusual_International,75,232.17,17412.75
+High_Value,75,2741.27,205595.04

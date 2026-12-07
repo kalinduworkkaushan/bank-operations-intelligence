@@ -1,0 +1,133 @@
+
+BANK OPERATIONS INTELLIGENCE
+REVISED DATA QUALITY AND EDA REPORT
+========================================
+
+DATASET OVERVIEW
+
+Original records: 10000
+Cleaned records: 10000
+Removed records: 0
+Unique customers: 1403
+
+DATA QUALITY
+
+Missing values before cleaning: 0
+Duplicate records before cleaning: 0
+Duplicate transaction IDs before cleaning: 0
+Invalid amounts before cleaning: 0
+
+TRANSACTION STATISTICS
+
+Total transaction value: 2,797,769.91
+Average transaction amount: 279.78
+Median transaction amount: 143.25
+
+SYNTHETIC ANOMALY LABELS
+
+Normal transactions: 9700
+Synthetic anomalies: 300
+Synthetic anomaly percentage: 3.00%
+
+ANOMALY BREAKDOWN
+
+                       transactions  average_amount  median_amount  maximum_amount
+anomaly_type                                                                      
+High_Value                       75     2741.267200        1214.31        28771.68
+Normal                         9700      261.818428         141.65         6475.20
+Rapid_Repeat                     75      218.322000         169.47          957.70
+Unusual_Hour                     75      249.989600         121.26         1746.45
+Unusual_International            75      232.170000         126.36         1850.20
+
+TRANSACTIONS BY CHANNEL
+
+         count        sum        mean   median
+channel                                       
+Mobile    2585  742372.65  287.184778  142.820
+POS       2340  616375.28  263.408239  135.560
+Online    2226  598316.70  268.785580  141.675
+ATM       1427  413581.61  289.825936  144.560
+Branch    1422  427123.67  300.368263  153.345
+
+TRANSACTIONS BY COUNTRY
+
+           count         sum        mean
+country                                 
+Sri Lanka   8801  2473021.21  280.993206
+UAE          314    70339.39  224.010796
+India        308    81211.06  263.672273
+Singapore    302    85774.73  284.022285
+UK           275    87423.52  317.903709
+
+TRANSACTIONS BY TYPE
+
+                  count        sum        mean
+transaction_type                              
+Transfer           3519  992496.87  282.039463
+Payment            2973  820244.23  275.897824
+Withdrawal         2041  569924.55  279.237898
+Deposit            1467  415104.26  282.961322
+
+MONTHLY ANALYSIS
+
+                  transactions  total_value
+transaction_date                           
+2025-01                    843    238386.56
+2025-02                    748    220853.07
+2025-03                    840    196196.78
+2025-04                    821    206997.46
+2025-05                    867    242112.46
+2025-06                    868    261825.81
+2025-07                    868    239414.64
+2025-08                    847    218251.72
+2025-09                    835    252299.49
+2025-10                    843    222806.99
+2025-11                    762    267307.49
+2025-12                    858    231317.44
+
+HOURLY ANALYSIS
+
+transaction_hour
+0     101
+1      28
+2       7
+3      11
+4      57
+5     138
+6     220
+7     364
+8     494
+9     548
+10    662
+11    660
+12    683
+13    611
+14    639
+15    622
+16    692
+17    723
+18    677
+19    577
+20    549
+21    412
+22    355
+23    170
+
+CUSTOMER ACTIVITY
+
+count    1403.000000
+mean        7.127584
+std         6.533910
+min         1.000000
+25%         3.000000
+50%         5.000000
+75%         9.000000
+max        62.000000
+
+IMPORTANT LIMITATION
+
+The dataset is synthetic.
+Anomaly labels are artificially injected scenarios.
+They are not verified financial fraud labels.
+Model performance on this dataset cannot establish
+real-world banking fraud detection performance.

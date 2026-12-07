@@ -1,0 +1,2 @@
+total_transactions,unique_customers,total_transaction_value,average_transaction_value,highest_transaction,synthetic_anomaly_count
+10000,1403,2797769.91,279.78,28771.68,300

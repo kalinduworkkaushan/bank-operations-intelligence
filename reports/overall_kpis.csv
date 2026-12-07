@@ -1,0 +1,2 @@
+total_transactions,unique_customers,total_transaction_value,average_transaction_value,highest_transaction,unusual_transactions
+10000,1498,3112715.79,311.27,36583.53,300

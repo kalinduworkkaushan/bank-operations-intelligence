@@ -1,0 +1,22 @@
+{
+    "model": "Isolation Forest",
+    "dataset": "Synthetic banking transactions",
+    "total_records": 10000,
+    "synthetic_anomalies": 300,
+    "predicted_anomalies": 300,
+    "precision": 0.1,
+    "recall": 0.1,
+    "f1_score": 0.1,
+    "roc_auc": 0.6995446735395188,
+    "confusion_matrix": [
+        [
+            9430,
+            270
+        ],
+        [
+            270,
+            30
+        ]
+    ],
+    "evaluation_note": "The model was fitted and evaluated on the same synthetic dataset. These results are an exploratory benchmark, not an independent test of generalisation or real-world fraud detection."
+}

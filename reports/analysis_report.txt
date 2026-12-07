@@ -1,0 +1,70 @@
+
+BANK OPERATIONS INTELLIGENCE
+DATA QUALITY AND ANALYSIS REPORT
+========================================
+
+DATASET OVERVIEW
+
+Original records: 10000
+Cleaned records: 10000
+Removed records: 0
+Unique customers: 1498
+
+DATA QUALITY
+
+Missing values before cleaning: 0
+Duplicate records before cleaning: 0
+Duplicate transaction IDs before cleaning: 0
+Invalid amounts before cleaning: 0
+
+TRANSACTION STATISTICS
+
+Total transaction value: 3,112,715.79
+Average transaction amount: 311.27
+Median transaction amount: 155.65
+
+SYNTHETIC ANOMALY LABELS
+
+Normal transactions: 9700
+Injected unusual transactions: 300
+Injected unusual percentage: 3.00%
+
+NOTE:
+These labels are artificially generated for project testing.
+They do not represent verified financial fraud.
+
+TRANSACTIONS BY CHANNEL
+
+         count            sum        mean
+channel                                  
+POS       2034  584889.618283  287.556351
+Online    2033  641028.160589  315.311442
+Mobile    2010  578297.510430  287.710204
+Branch    1986  630544.862746  317.494896
+ATM       1937  677955.642381  350.002913
+
+TRANSACTIONS BY COUNTRY
+
+           count           sum        mean
+country                                   
+Sri Lanka   8480  2.656410e+06  313.255938
+India        415  1.206049e+05  290.614154
+UK           397  1.144245e+05  288.222913
+Singapore    369  1.058550e+05  286.869807
+UAE          339  1.154211e+05  340.475246
+
+TRANSACTIONS BY TYPE
+
+                  count            sum        mean
+transaction_type                                  
+Deposit            2520  770509.996300  305.757935
+Payment            2507  766213.533325  305.629650
+Withdrawal         2501  813825.542850  325.400057
+Transfer           2472  762166.721954  308.319871
+
+NORMAL VS UNUSUAL AMOUNTS
+
+                   count         mean       median           max
+synthetic_anomaly                                               
+0                   9700   244.464021   150.055000   6678.960000
+1                    300  2471.382648  1359.444606  36583.529306
